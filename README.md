@@ -1,2 +1,3 @@
 # freezer-meat-tracker
 Python FastAPI app to track meat in your freezer with QR codes
+This program is designed to make keeping track of meat products over various freezers easy. My family hunts as well as raises beef cattle, therefore we have an overstock of meat with over 6 different freezers. It is hard to know what cuts of meat we have where. This program is designed to help fix this. There are qr-codes made for each packet of meat that contains details like: cut of meat, type of meat, date stored, fridge identification, and weight. The meat will be scanned before being frozed and the details will be added to the database. From the app, you can then search for types of meat and filter by certain criteria to find packets of meat quickly. 
